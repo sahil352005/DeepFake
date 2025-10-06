@@ -1,0 +1,55 @@
+# Virtual environments
+venv/
+deepfake-env/
+.env/
+.venv/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Dataset directory
+Celeb-DF-v2/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Model files and checkpoints
+models/
+*.h5
+*.pth
+*.pkl
+*.model
+*.weights
+
+# Processed data
+processed/
+*.npy
+*.npz
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Logs and databases
+*.log
+*.sqlite
+logs/
+
+# Local configuration
+.env
+config.local.ini
